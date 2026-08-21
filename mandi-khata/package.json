@@ -1,0 +1,75 @@
+{
+  "name": "mandi-khata",
+  "productName": "Mandi Khata",
+  "version": "1.6.0",
+  "description": "Offline desktop ledger for grain traders \u2014 Electron + SQLite",
+  "main": "main.js",
+  "author": "Yasir Hanif",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win",
+    "dist:portable": "electron-builder --win portable"
+  },
+  "dependencies": {
+    "sql.js": "^1.14.1"
+  },
+  "devDependencies": {
+    "electron": "^31.7.7",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "pk.mandikhata.app",
+    "productName": "Mandi Khata",
+    "asar": true,
+    "asarUnpack": [
+      "**/node_modules/sql.js/**"
+    ],
+    "files": [
+      "main.js",
+      "preload.js",
+      "db.js",
+      "renderer/**",
+      "node_modules/**"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Mandi Khata"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR-USERNAME/mandi-khata.git"
+  },
+  "keywords": [
+    "electron",
+    "sqlite",
+    "offline-first",
+    "desktop-app",
+    "ledger",
+    "erp",
+    "pakistan"
+  ]
+}
