@@ -2,7 +2,7 @@
 
 An offline-first desktop application built for grain traders in Pakistan's agricultural markets (*mandi*). It replaces a fragile set of macro-enabled Excel workbooks with a single application backed by SQLite — **no internet required, ever**.
 
-**Live demo → https://YOUR-USERNAME.github.io/mandi-khata/**
+**Live demo → https://umar195.github.io/mandi-khata/**
 Login: `demo` / `demo123` — then open **Settings → Sample data load karen** to fill it with realistic data.
 
 > Built for a real grain trading business in Punjab, Pakistan, and in daily production use. The demo runs entirely in your browser; nothing is sent anywhere.
