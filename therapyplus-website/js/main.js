@@ -100,6 +100,9 @@
       event.preventDefault();
       const note = form.querySelector('.form-note');
       if (note) {
+        note.classList.remove('show');
+        // Force a reflow so the fade-up animation replays on resubmission.
+        void note.offsetWidth;
         note.classList.add('show');
       }
       form.reset();
